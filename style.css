@@ -472,6 +472,16 @@ button {
   justify-content: center;
   align-items: center;
 }
+.about-image img {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 0 auto;
+}
+.about-content {
+  text-align: center;
+}
+
 
 .about-image-placeholder svg {
   color: var(--lavender);
