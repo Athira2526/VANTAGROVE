@@ -1156,3 +1156,23 @@ textarea {
     padding: .7rem 1rem;
   }
 }
+@media (max-width: 768px) {
+  .booking-container {
+    flex-direction: row;   /* keep horizontal layout */
+    flex-wrap: wrap;       /* allow wrapping if too narrow */
+  }
+  .booking-form, .booking-info {
+    max-width: 100%;       /* each can shrink to fit */
+    flex: 1;
+  }
+}
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr; /* stack on phones */
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 1fr 1fr; /* side-by-side on tablets */
+  }
+}
